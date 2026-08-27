@@ -335,11 +335,6 @@ Initializes a chat client pointing to the Groq API gateway:
 
 ---
 
-## 📄 License
-
-This repository is licensed under the [MIT License](LICENSE).
-
----
 
 ## 🙏 Acknowledgements
 
